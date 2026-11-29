@@ -1,0 +1,433 @@
+{
+  "name": "battle-deaths",
+  "title": "Battle-Related Deaths in Armed Conflicts, Non-State Conflicts and One-Sided Violence, 1989-2025 (UCDP)",
+  "description": "Deaths in organized violence worldwide, 1989-2025, from the Uppsala Conflict Data Program (UCDP), version 26.1: battle-related deaths in each state-based armed conflict per year (conflicts where at least one side is the government of a state and at least 25 battle-related deaths occur in a calendar year), with conflict sides, location, region, type of conflict and incompatibility; deaths in non-state conflicts (between organized groups, neither of them a government); deaths of civilians in one-sided violence by governments and formally organized groups; and totals by year, region and type of violence. Every figure keeps UCDP's low, best and high estimates. Frozen snapshot of UCDP version 26.1, retrieved 2026-11-29. Source: UCDP, Uppsala University (CC BY 4.0).",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International. UCDP: \"All datasets are free of charge and licensed under CC BY 4.0 — you are free to use and redistribute them provided you cite the relevant publications listed with each dataset.\" Cite: Davies, S., Pettersson, T., & Öberg, M. (2026). Organized violence 1989–2025, and violent political protests. Journal of Peace Research, 63(4). https://doi.org/10.1093/jopres/xjag046",
+      "path": "https://ucdp.uu.se/downloads/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Uppsala Conflict Data Program (UCDP), Department of Peace and Conflict Research, Uppsala University: UCDP Battle-Related Deaths Dataset version 26.1 (conflict level)",
+      "path": "https://ucdp.uu.se/downloads/"
+    },
+    {
+      "title": "UCDP Non-State Conflict Dataset version 26.1 and UCDP One-sided Violence Dataset version 26.1",
+      "path": "https://ucdp.uu.se/downloads/"
+    },
+    {
+      "title": "UCDP Battle-Related Deaths Dataset Codebook v26.1 (Pettersson 2026)",
+      "path": "https://ucdp.uu.se/downloads/brd/ucdp-brd-codebook-261.pdf"
+    },
+    {
+      "title": "Davies, Pettersson & Öberg (2026), Organized violence 1989–2025, and violent political protests, Journal of Peace Research 63(4) (the citation UCDP asks for)",
+      "path": "https://doi.org/10.1093/jopres/xjag046"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-11-29"
+  },
+  "resources": [
+    {
+      "path": "data/state-based-conflicts.csv",
+      "name": "state-based-conflicts",
+      "title": "Battle-related deaths by state-based armed conflict and year, 1989-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "conflict_id",
+            "type": "integer",
+            "description": "UCDP conflict identifier (as in the UCDP/PRIO Armed Conflict Dataset 26.1); stable across years."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "UCDP location_inc: the country or countries whose government(s) have a primary claim to the incompatibility, comma-separated if several."
+          },
+          {
+            "name": "side_a",
+            "type": "string",
+            "description": "Side A: the government side in intrastate conflicts; comma-separated if several."
+          },
+          {
+            "name": "side_a_2nd",
+            "type": "string",
+            "description": "States that sent troops to support side A (secondary warring parties); comma-separated; empty if none."
+          },
+          {
+            "name": "side_b",
+            "type": "string",
+            "description": "Side B: the opposition organization(s) or state(s) fighting side A in this conflict-year; comma-separated if several."
+          },
+          {
+            "name": "side_b_2nd",
+            "type": "string",
+            "description": "States that sent troops to support side B; comma-separated; empty if none."
+          },
+          {
+            "name": "incompatibility",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "territory",
+                "government",
+                "government and territory"
+              ]
+            },
+            "description": "What the conflict is over (UCDP codes 1, 2, 3)."
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "The territory fought over, where the incompatibility concerns territory; empty otherwise."
+          },
+          {
+            "name": "type_of_conflict",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "extrasystemic",
+                "interstate",
+                "intrastate",
+                "internationalized intrastate"
+              ]
+            },
+            "description": "UCDP type (codes 1-4). Internationalized intrastate: a government against rebels with foreign troops on at least one side."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region(s) of the incompatibility (not of the fighting), by UCDP's codebook labels; several separated by \"; \" for interstate conflicts spanning regions."
+          },
+          {
+            "name": "battle_location",
+            "type": "string",
+            "description": "Countries where battle-related deaths were recorded, comma-separated. UCDP warns never to use this for geographic analysis: a country is listed if even one death occurred there."
+          },
+          {
+            "name": "deaths_low",
+            "type": "integer",
+            "description": "UCDP low estimate of deaths. Aggregated low estimates for all incidents in the year. Can be below the 25-death threshold, even 0, while the best estimate meets it."
+          },
+          {
+            "name": "deaths_best",
+            "type": "integer",
+            "description": "UCDP best estimate of deaths: the aggregated most reliable figures for all incidents in the year; where sources disagree and none is judged more reliable, UCDP takes the lower figure. Use this column for totals and rankings."
+          },
+          {
+            "name": "deaths_high",
+            "type": "integer",
+            "description": "UCDP high estimate of deaths: aggregated high estimates for all incidents in the year. UCDP: there may be more deaths than the high estimate, but it is very unlikely that there are fewer than the best estimate."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "conflict_id"
+        ]
+      }
+    },
+    {
+      "path": "data/non-state-conflicts.csv",
+      "name": "non-state-conflicts",
+      "title": "Deaths in non-state conflicts by conflict and year, 1989-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "conflict_id",
+            "type": "integer",
+            "description": "UCDP non-state conflict identifier."
+          },
+          {
+            "name": "side_a",
+            "type": "string",
+            "description": "Side A (UCDP lists the sides in alphabetical order, by latest known names); comma-separated if several groups."
+          },
+          {
+            "name": "side_b",
+            "type": "string",
+            "description": "Side B; comma-separated if several groups."
+          },
+          {
+            "name": "organization",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "formally organized groups",
+                "supporters of parties or other organizations",
+                "communal identity groups"
+              ]
+            },
+            "description": "UCDP org level 1-3: formally organized groups (rebel groups with an announced name and military factions; in this data also, for example, Mexican cartels); informally organized supporters of political parties, candidates or other organizations; informally organized groups sharing an ethnic, clan, religious, national or tribal identity (communal conflict)."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Countries where the fighting took place, comma-separated. UCDP warns not to use it for geographic analysis."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region(s) of the row as UCDP codes them, by its codebook labels (Europe, Middle East, Asia, Africa, Americas), separated by \"; \" where UCDP lists more than one."
+          },
+          {
+            "name": "deaths_low",
+            "type": "integer",
+            "description": "UCDP low estimate of deaths. Aggregated low estimates for all incidents in the year. Can be below the 25-death threshold, even 0, while the best estimate meets it."
+          },
+          {
+            "name": "deaths_best",
+            "type": "integer",
+            "description": "UCDP best estimate of deaths: the aggregated most reliable figures for all incidents in the year; where sources disagree and none is judged more reliable, UCDP takes the lower figure. Use this column for totals and rankings."
+          },
+          {
+            "name": "deaths_high",
+            "type": "integer",
+            "description": "UCDP high estimate of deaths: aggregated high estimates for all incidents in the year. UCDP: there may be more deaths than the high estimate, but it is very unlikely that there are fewer than the best estimate."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "conflict_id"
+        ]
+      }
+    },
+    {
+      "path": "data/one-sided-violence.csv",
+      "name": "one-sided-violence",
+      "title": "Civilians killed in one-sided violence by actor and year, 1989-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "conflict_id",
+            "type": "integer",
+            "description": "UCDP identifier of the one-sided violence episode (one per actor)."
+          },
+          {
+            "name": "actor_id",
+            "type": "integer",
+            "description": "UCDP actor identifier."
+          },
+          {
+            "name": "actor_name",
+            "type": "string",
+            "description": "The government or formally organized group that killed civilians, as UCDP names it."
+          },
+          {
+            "name": "actor_name_full",
+            "type": "string",
+            "description": "UCDP's full name of the actor in English (whitespace tidied)."
+          },
+          {
+            "name": "is_government",
+            "type": "boolean",
+            "description": "true if the actor is the government of a state."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Countries where the violence took place, comma-separated. UCDP warns not to use it for geographic analysis."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region(s) of the row as UCDP codes them, by its codebook labels (Europe, Middle East, Asia, Africa, Americas), separated by \"; \" where UCDP lists more than one."
+          },
+          {
+            "name": "deaths_low",
+            "type": "integer",
+            "description": "UCDP low estimate of deaths. Aggregated low estimates for all incidents in the year. Can be below the 25-death threshold, even 0, while the best estimate meets it."
+          },
+          {
+            "name": "deaths_best",
+            "type": "integer",
+            "description": "UCDP best estimate of deaths: the aggregated most reliable figures for all incidents in the year; where sources disagree and none is judged more reliable, UCDP takes the lower figure. Use this column for totals and rankings."
+          },
+          {
+            "name": "deaths_high",
+            "type": "integer",
+            "description": "UCDP high estimate of deaths: aggregated high estimates for all incidents in the year. UCDP: there may be more deaths than the high estimate, but it is very unlikely that there are fewer than the best estimate."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "conflict_id"
+        ]
+      }
+    },
+    {
+      "path": "data/deaths-by-region.csv",
+      "name": "deaths-by-region",
+      "title": "Deaths by year, region and type of organized violence, 1989-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "violence_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "state-based",
+                "non-state",
+                "one-sided"
+              ]
+            },
+            "description": "state-based: battle-related deaths in armed conflicts with a government on at least one side; non-state: battle-related deaths in conflicts between non-government groups; one-sided: civilians killed deliberately by a government or formally organized group."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Africa",
+                "Americas",
+                "Asia",
+                "Europe",
+                "Middle East",
+                "Multiple regions"
+              ]
+            },
+            "description": "UCDP region of the row (for state-based conflicts the region of the incompatibility). Rows UCDP codes to more than one region are counted once, under Multiple regions, not split."
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Number of conflicts (state-based, non-state) or actors (one-sided) in the year and region with at least 25 deaths."
+          },
+          {
+            "name": "deaths_low",
+            "type": "integer",
+            "description": "Sum of UCDP low estimates."
+          },
+          {
+            "name": "deaths_best",
+            "type": "integer",
+            "description": "Sum of UCDP best estimates."
+          },
+          {
+            "name": "deaths_high",
+            "type": "integer",
+            "description": "Sum of UCDP high estimates."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "violence_type",
+          "region"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "state-based-deaths-by-region-chart",
+      "title": "Battle-related deaths in state-based armed conflicts by region, 1989-2025 (UCDP best estimates)",
+      "resources": [
+        "deaths-by-region"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.violence_type == 'state-based'"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "ordinal",
+            "axis": {
+              "title": null,
+              "labelAngle": 0,
+              "values": [
+                1989,
+                1995,
+                2000,
+                2005,
+                2010,
+                2015,
+                2020,
+                2025
+              ]
+            }
+          },
+          "y": {
+            "field": "deaths_best",
+            "type": "quantitative",
+            "aggregate": "sum",
+            "stack": "zero",
+            "axis": {
+              "title": "Battle-related deaths (best estimate)"
+            }
+          },
+          "color": {
+            "field": "region",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Europe",
+              "Middle East",
+              "Africa",
+              "Asia",
+              "Americas",
+              "Multiple regions"
+            ]
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "ordinal"
+            },
+            {
+              "field": "region",
+              "type": "nominal"
+            },
+            {
+              "field": "deaths_best",
+              "type": "quantitative",
+              "aggregate": "sum",
+              "title": "deaths (best)",
+              "format": ","
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

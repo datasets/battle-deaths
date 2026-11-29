@@ -1,0 +1,667 @@
+year,violence_type,region,count,deaths_low,deaths_best,deaths_high
+1989,state-based,Africa,13,35349,35390,48179
+1989,state-based,Americas,9,8386,8715,11158
+1989,state-based,Asia,13,5961,10018,24347
+1989,state-based,Europe,2,287,287,538
+1989,state-based,Middle East,4,1150,1257,1459
+1989,state-based,Multiple regions,0,0,0,0
+1989,non-state,Africa,5,2507,2507,3484
+1989,non-state,Americas,0,0,0,0
+1989,non-state,Asia,9,1212,1214,1623
+1989,non-state,Europe,2,0,139,139
+1989,non-state,Middle East,3,300,310,352
+1989,non-state,Multiple regions,0,0,0,0
+1989,one-sided,Africa,11,3694,3714,9109
+1989,one-sided,Americas,5,336,699,1113
+1989,one-sided,Asia,7,1652,3338,5783
+1989,one-sided,Europe,1,199,199,779
+1989,one-sided,Middle East,2,158,158,162
+1989,one-sided,Multiple regions,0,0,0,0
+1990,state-based,Africa,13,62491,64839,78846
+1990,state-based,Americas,6,2603,2610,2878
+1990,state-based,Asia,20,9704,10132,12741
+1990,state-based,Europe,3,122,236,448
+1990,state-based,Middle East,7,2165,2480,2907
+1990,state-based,Multiple regions,0,0,0,0
+1990,non-state,Africa,6,1373,1373,2119
+1990,non-state,Americas,1,41,41,46
+1990,non-state,Asia,7,2372,2504,2873
+1990,non-state,Europe,2,198,198,358
+1990,non-state,Middle East,3,1036,1135,1403
+1990,non-state,Multiple regions,0,0,0,0
+1990,one-sided,Africa,19,6310,6574,8959
+1990,one-sided,Americas,5,401,936,1013
+1990,one-sided,Asia,12,1893,1967,2523
+1990,one-sided,Europe,0,0,0,0
+1990,one-sided,Middle East,2,380,380,2763
+1990,one-sided,Multiple regions,0,0,0,0
+1991,state-based,Africa,18,23662,25480,35548
+1991,state-based,Americas,5,2078,2183,2430
+1991,state-based,Asia,15,15303,15508,17611
+1991,state-based,Europe,7,3327,3400,5243
+1991,state-based,Middle East,8,23741,23784,30587
+1991,state-based,Multiple regions,0,0,0,0
+1991,non-state,Africa,13,2613,2707,4431
+1991,non-state,Americas,2,87,90,100
+1991,non-state,Asia,4,704,704,770
+1991,non-state,Europe,3,331,359,370
+1991,non-state,Middle East,0,0,0,0
+1991,non-state,Multiple regions,0,0,0,0
+1991,one-sided,Africa,19,5702,5754,8013
+1991,one-sided,Americas,6,402,713,1609
+1991,one-sided,Asia,8,1254,1438,1950
+1991,one-sided,Europe,1,33,33,54
+1991,one-sided,Middle East,2,1808,1808,2521
+1991,one-sided,Multiple regions,0,0,0,0
+1992,state-based,Africa,15,6779,6887,22944
+1992,state-based,Americas,4,2732,2732,2905
+1992,state-based,Asia,17,16984,17039,20614
+1992,state-based,Europe,9,21314,24592,29007
+1992,state-based,Middle East,6,2159,2160,2700
+1992,state-based,Multiple regions,0,0,0,0
+1992,non-state,Africa,22,7229,7460,11622
+1992,non-state,Americas,0,0,0,0
+1992,non-state,Asia,4,999,1010,1737
+1992,non-state,Europe,2,1552,1613,1617
+1992,non-state,Middle East,4,375,375,381
+1992,non-state,Multiple regions,0,0,0,0
+1992,one-sided,Africa,14,3770,4087,5898
+1992,one-sided,Americas,3,271,544,1316
+1992,one-sided,Asia,12,1414,1446,1795
+1992,one-sided,Europe,4,5227,5251,6081
+1992,one-sided,Middle East,2,364,375,469
+1992,one-sided,Multiple regions,0,0,0,0
+1993,state-based,Africa,11,15057,15064,27206
+1993,state-based,Americas,3,912,912,955
+1993,state-based,Asia,13,9368,9385,14590
+1993,state-based,Europe,9,15715,16717,20644
+1993,state-based,Middle East,8,2876,2876,4367
+1993,state-based,Multiple regions,0,0,0,0
+1993,non-state,Africa,24,11093,13984,31653
+1993,non-state,Americas,2,72,72,72
+1993,non-state,Asia,6,518,518,723
+1993,non-state,Europe,0,0,0,0
+1993,non-state,Middle East,2,141,148,192
+1993,non-state,Multiple regions,0,0,0,0
+1993,one-sided,Africa,25,11380,11851,27530
+1993,one-sided,Americas,6,308,440,959
+1993,one-sided,Asia,8,576,579,1870
+1993,one-sided,Europe,6,666,687,1240
+1993,one-sided,Middle East,2,522,552,594
+1993,one-sided,Multiple regions,0,0,0,0
+1994,state-based,Africa,15,9454,9606,18428
+1994,state-based,Americas,4,1558,1558,2071
+1994,state-based,Asia,19,12567,12642,17479
+1994,state-based,Europe,6,7921,8758,12314
+1994,state-based,Middle East,6,5739,5959,7879
+1994,state-based,Multiple regions,0,0,0,0
+1994,non-state,Africa,15,2852,3869,16345
+1994,non-state,Americas,2,155,155,155
+1994,non-state,Asia,6,225,275,275
+1994,non-state,Europe,2,244,244,370
+1994,non-state,Middle East,3,756,756,1055
+1994,non-state,Multiple regions,0,0,0,0
+1994,one-sided,Africa,21,353066,778178,1622545
+1994,one-sided,Americas,6,304,530,965
+1994,one-sided,Asia,5,388,389,534
+1994,one-sided,Europe,1,282,282,383
+1994,one-sided,Middle East,3,306,306,329
+1994,one-sided,Multiple regions,0,0,0,0
+1995,state-based,Africa,11,6655,6806,12739
+1995,state-based,Americas,4,1114,1127,1336
+1995,state-based,Asia,15,12634,12719,15122
+1995,state-based,Europe,5,10679,11479,17305
+1995,state-based,Middle East,6,4614,4624,5710
+1995,state-based,Multiple regions,0,0,0,0
+1995,non-state,Africa,16,2435,2435,3158
+1995,non-state,Americas,2,65,65,65
+1995,non-state,Asia,6,1265,1265,1928
+1995,non-state,Europe,0,0,0,0
+1995,non-state,Middle East,3,704,704,1067
+1995,non-state,Multiple regions,0,0,0,0
+1995,one-sided,Africa,19,9080,11408,18517
+1995,one-sided,Americas,4,147,221,274
+1995,one-sided,Asia,8,519,522,640
+1995,one-sided,Europe,4,8536,8586,8845
+1995,one-sided,Middle East,3,207,207,355
+1995,one-sided,Multiple regions,1,141,141,2471
+1996,state-based,Africa,12,7788,8188,10928
+1996,state-based,Americas,3,1307,1314,1384
+1996,state-based,Asia,18,12017,12034,13953
+1996,state-based,Europe,1,2704,2721,4027
+1996,state-based,Middle East,7,4644,4646,4797
+1996,state-based,Multiple regions,0,0,0,0
+1996,non-state,Africa,17,1765,3460,6200
+1996,non-state,Americas,0,0,0,0
+1996,non-state,Asia,6,426,606,664
+1996,non-state,Europe,0,0,0,0
+1996,non-state,Middle East,1,130,130,265
+1996,non-state,Multiple regions,0,0,0,0
+1996,one-sided,Africa,17,41738,52730,68709
+1996,one-sided,Americas,3,225,236,273
+1996,one-sided,Asia,12,894,932,973
+1996,one-sided,Europe,1,42,42,54
+1996,one-sided,Middle East,5,341,351,586
+1996,one-sided,Multiple regions,0,0,0,0
+1997,state-based,Africa,14,23131,24107,41040
+1997,state-based,Americas,2,661,661,783
+1997,state-based,Asia,18,9279,11498,14843
+1997,state-based,Europe,1,29,29,36
+1997,state-based,Middle East,4,4091,4094,5331
+1997,state-based,Multiple regions,0,0,0,0
+1997,non-state,Africa,19,3202,3202,3628
+1997,non-state,Americas,3,110,110,136
+1997,non-state,Asia,4,640,640,816
+1997,non-state,Europe,1,26,26,36
+1997,non-state,Middle East,2,328,328,372
+1997,non-state,Multiple regions,0,0,0,0
+1997,one-sided,Africa,20,18897,19783,53546
+1997,one-sided,Americas,3,292,294,332
+1997,one-sided,Asia,7,1049,1050,1253
+1997,one-sided,Europe,0,0,0,0
+1997,one-sided,Middle East,1,77,77,93
+1997,one-sided,Multiple regions,0,0,0,0
+1998,state-based,Africa,17,22322,23573,31507
+1998,state-based,Americas,2,963,964,1409
+1998,state-based,Asia,15,11993,12248,14728
+1998,state-based,Europe,3,714,1298,2355
+1998,state-based,Middle East,3,2155,2155,2247
+1998,state-based,Multiple regions,0,0,0,0
+1998,non-state,Africa,26,2196,2810,3489
+1998,non-state,Americas,3,216,216,422
+1998,non-state,Asia,7,428,428,491
+1998,non-state,Europe,1,38,38,38
+1998,non-state,Middle East,1,31,31,33
+1998,non-state,Multiple regions,0,0,0,0
+1998,one-sided,Africa,25,8695,9529,19412
+1998,one-sided,Americas,3,508,508,555
+1998,one-sided,Asia,13,4893,7017,8751
+1998,one-sided,Europe,1,211,211,484
+1998,one-sided,Middle East,1,68,68,68
+1998,one-sided,Multiple regions,0,0,0,0
+1999,state-based,Africa,16,60316,61435,73493
+1999,state-based,Americas,2,2000,2024,2434
+1999,state-based,Asia,16,9117,9295,11322
+1999,state-based,Europe,3,7168,7258,15282
+1999,state-based,Middle East,3,1432,1432,1517
+1999,state-based,Multiple regions,0,0,0,0
+1999,non-state,Africa,30,4052,4500,10240
+1999,non-state,Americas,2,205,205,286
+1999,non-state,Asia,3,885,1352,1778
+1999,non-state,Europe,0,0,0,0
+1999,non-state,Middle East,1,28,30,30
+1999,non-state,Multiple regions,0,0,0,0
+1999,one-sided,Africa,20,8936,9140,13998
+1999,one-sided,Americas,6,2021,2049,2131
+1999,one-sided,Asia,11,2191,2212,3488
+1999,one-sided,Europe,3,1124,1124,3344
+1999,one-sided,Middle East,2,76,76,698
+1999,one-sided,Multiple regions,0,0,0,0
+2000,state-based,Africa,15,59034,59896,67614
+2000,state-based,Americas,1,1867,1881,2255
+2000,state-based,Asia,18,12257,13639,15877
+2000,state-based,Europe,1,2907,2907,5329
+2000,state-based,Middle East,5,348,351,394
+2000,state-based,Multiple regions,0,0,0,0
+2000,non-state,Africa,37,5336,5980,10048
+2000,non-state,Americas,6,532,540,728
+2000,non-state,Asia,5,724,749,1033
+2000,non-state,Europe,0,0,0,0
+2000,non-state,Middle East,3,158,159,172
+2000,non-state,Multiple regions,0,0,0,0
+2000,one-sided,Africa,19,2859,2972,4290
+2000,one-sided,Americas,5,2085,2103,2408
+2000,one-sided,Asia,15,1952,1998,2073
+2000,one-sided,Europe,1,1384,1411,1666
+2000,one-sided,Middle East,1,30,30,38
+2000,one-sided,Multiple regions,0,0,0,0
+2001,state-based,Africa,15,8886,10636,15687
+2001,state-based,Americas,2,3397,3447,4015
+2001,state-based,Asia,15,6171,6731,15146
+2001,state-based,Europe,2,862,863,1265
+2001,state-based,Middle East,3,543,549,611
+2001,state-based,Multiple regions,1,1388,1397,2075
+2001,non-state,Africa,27,3399,3446,5651
+2001,non-state,Americas,5,908,916,1009
+2001,non-state,Asia,7,728,764,966
+2001,non-state,Europe,0,0,0,0
+2001,non-state,Middle East,0,0,0,0
+2001,non-state,Multiple regions,0,0,0,0
+2001,one-sided,Africa,15,2512,2582,3282
+2001,one-sided,Americas,6,4796,4816,5240
+2001,one-sided,Asia,11,1238,1248,3378
+2001,one-sided,Europe,1,188,188,389
+2001,one-sided,Middle East,2,91,93,96
+2001,one-sided,Multiple regions,0,0,0,0
+2002,state-based,Africa,15,6851,7452,12269
+2002,state-based,Americas,2,4196,4267,5224
+2002,state-based,Asia,13,6217,7431,7848
+2002,state-based,Europe,1,1131,1289,3196
+2002,state-based,Middle East,2,711,718,793
+2002,state-based,Multiple regions,0,0,0,0
+2002,non-state,Africa,32,4779,4995,6578
+2002,non-state,Americas,4,860,979,1214
+2002,non-state,Asia,4,308,332,405
+2002,non-state,Europe,0,0,0,0
+2002,non-state,Middle East,1,85,85,160
+2002,non-state,Multiple regions,0,0,0,0
+2002,one-sided,Africa,30,9456,9732,12726
+2002,one-sided,Americas,4,1639,1688,1995
+2002,one-sided,Asia,11,1902,1970,2277
+2002,one-sided,Europe,1,177,204,379
+2002,one-sided,Middle East,3,254,254,257
+2002,one-sided,Multiple regions,0,0,0,0
+2003,state-based,Africa,12,6226,6358,9240
+2003,state-based,Americas,2,2124,2151,2205
+2003,state-based,Asia,15,5617,5888,7225
+2003,state-based,Europe,1,476,480,626
+2003,state-based,Middle East,2,461,461,483
+2003,state-based,Multiple regions,1,7927,7927,13814
+2003,non-state,Africa,32,2825,2912,4732
+2003,non-state,Americas,4,287,306,325
+2003,non-state,Asia,4,211,280,318
+2003,non-state,Europe,0,0,0,0
+2003,non-state,Middle East,1,62,66,316
+2003,non-state,Multiple regions,0,0,0,0
+2003,one-sided,Africa,25,9022,9528,32755
+2003,one-sided,Americas,8,2363,2377,2486
+2003,one-sided,Asia,12,1326,1391,1933
+2003,one-sided,Europe,1,32,68,70
+2003,one-sided,Middle East,3,188,188,212
+2003,one-sided,Multiple regions,0,0,0,0
+2004,state-based,Africa,10,5979,6045,8763
+2004,state-based,Americas,3,1833,1943,2872
+2004,state-based,Asia,15,5508,5794,6771
+2004,state-based,Europe,2,1161,1178,1380
+2004,state-based,Middle East,3,4729,4756,6991
+2004,state-based,Multiple regions,0,0,0,0
+2004,non-state,Africa,22,2864,3249,3885
+2004,non-state,Americas,7,606,606,617
+2004,non-state,Asia,3,142,151,236
+2004,non-state,Europe,0,0,0,0
+2004,non-state,Middle East,2,145,155,195
+2004,non-state,Multiple regions,0,0,0,0
+2004,one-sided,Africa,18,7530,7963,34633
+2004,one-sided,Americas,6,1752,1763,1930
+2004,one-sided,Asia,13,1597,1954,2177
+2004,one-sided,Europe,3,337,340,352
+2004,one-sided,Middle East,6,266,266,338
+2004,one-sided,Multiple regions,0,0,0,0
+2005,state-based,Africa,8,1574,1600,2807
+2005,state-based,Americas,2,1641,1670,1903
+2005,state-based,Asia,16,5044,5294,5934
+2005,state-based,Europe,2,675,707,761
+2005,state-based,Middle East,5,3092,3166,4174
+2005,state-based,Multiple regions,0,0,0,0
+2005,non-state,Africa,24,1430,1552,1793
+2005,non-state,Americas,3,471,471,510
+2005,non-state,Asia,3,154,169,228
+2005,non-state,Europe,0,0,0,0
+2005,non-state,Middle East,0,0,0,0
+2005,non-state,Multiple regions,0,0,0,0
+2005,one-sided,Africa,12,1943,2070,2625
+2005,one-sided,Americas,6,1165,1186,1248
+2005,one-sided,Asia,9,1302,1340,1504
+2005,one-sided,Europe,0,0,0,0
+2005,one-sided,Middle East,9,1161,1168,1303
+2005,one-sided,Multiple regions,1,52,52,54
+2006,state-based,Africa,10,3430,3694,8930
+2006,state-based,Americas,2,749,749,897
+2006,state-based,Asia,15,9430,9607,12195
+2006,state-based,Europe,1,259,259,357
+2006,state-based,Middle East,5,5195,5978,6525
+2006,state-based,Multiple regions,0,0,0,0
+2006,non-state,Africa,22,2096,2144,2654
+2006,non-state,Americas,2,669,669,852
+2006,non-state,Asia,4,225,226,277
+2006,non-state,Europe,0,0,0,0
+2006,non-state,Middle East,1,36,36,46
+2006,non-state,Multiple regions,0,0,0,0
+2006,one-sided,Africa,11,1752,1766,2535
+2006,one-sided,Americas,4,457,457,472
+2006,one-sided,Asia,12,1591,1601,1757
+2006,one-sided,Europe,0,0,0,0
+2006,one-sided,Middle East,4,555,650,833
+2006,one-sided,Multiple regions,0,0,0,0
+2007,state-based,Africa,12,3264,3349,5326
+2007,state-based,Americas,3,501,538,584
+2007,state-based,Asia,14,11417,12080,15632
+2007,state-based,Europe,2,176,176,273
+2007,state-based,Middle East,4,3034,3238,3673
+2007,state-based,Multiple regions,0,0,0,0
+2007,non-state,Africa,13,1157,1163,1292
+2007,non-state,Americas,4,1964,1971,2368
+2007,non-state,Asia,6,691,691,859
+2007,non-state,Europe,0,0,0,0
+2007,non-state,Middle East,3,381,383,402
+2007,non-state,Multiple regions,0,0,0,0
+2007,one-sided,Africa,15,1191,1207,1638
+2007,one-sided,Americas,3,360,360,375
+2007,one-sided,Asia,11,1175,1323,1581
+2007,one-sided,Europe,0,0,0,0
+2007,one-sided,Middle East,3,1566,2124,2281
+2007,one-sided,Multiple regions,0,0,0,0
+2008,state-based,Africa,13,4620,4678,7266
+2008,state-based,Americas,3,598,613,708
+2008,state-based,Asia,15,18400,18906,23205
+2008,state-based,Europe,3,930,1055,1355
+2008,state-based,Middle East,5,3466,3615,4697
+2008,state-based,Multiple regions,0,0,0,0
+2008,non-state,Africa,23,1444,1457,1736
+2008,non-state,Americas,4,3799,3806,4006
+2008,non-state,Asia,8,825,825,1077
+2008,non-state,Europe,0,0,0,0
+2008,non-state,Middle East,2,85,100,126
+2008,non-state,Multiple regions,0,0,0,0
+2008,one-sided,Africa,14,1956,1990,2798
+2008,one-sided,Americas,6,404,447,485
+2008,one-sided,Asia,14,1426,1526,1690
+2008,one-sided,Europe,0,0,0,0
+2008,one-sided,Middle East,1,510,526,542
+2008,one-sided,Multiple regions,0,0,0,0
+2009,state-based,Africa,13,5220,5600,7638
+2009,state-based,Americas,3,853,931,1195
+2009,state-based,Asia,15,22898,25281,31387
+2009,state-based,Europe,1,553,697,780
+2009,state-based,Middle East,5,3131,3497,3916
+2009,state-based,Multiple regions,0,0,0,0
+2009,non-state,Africa,19,2985,3088,3355
+2009,non-state,Americas,4,5570,5674,5711
+2009,non-state,Asia,8,640,645,1165
+2009,non-state,Europe,0,0,0,0
+2009,non-state,Middle East,1,28,28,28
+2009,non-state,Multiple regions,0,0,0,0
+2009,one-sided,Africa,9,3804,3919,4547
+2009,one-sided,Americas,5,214,301,358
+2009,one-sided,Asia,9,1113,1147,1272
+2009,one-sided,Europe,0,0,0,0
+2009,one-sided,Middle East,4,609,746,780
+2009,one-sided,Multiple regions,0,0,0,0
+2010,state-based,Africa,10,3749,3993,7161
+2010,state-based,Americas,3,735,776,1330
+2010,state-based,Asia,12,13838,14303,17015
+2010,state-based,Europe,1,409,418,634
+2010,state-based,Middle East,5,1868,2162,2444
+2010,state-based,Multiple regions,0,0,0,0
+2010,non-state,Africa,14,1916,2008,2856
+2010,non-state,Americas,11,6226,6245,6680
+2010,non-state,Asia,6,508,525,1001
+2010,non-state,Europe,0,0,0,0
+2010,non-state,Middle East,1,17,26,26
+2010,non-state,Multiple regions,0,0,0,0
+2010,one-sided,Africa,10,1182,1226,1425
+2010,one-sided,Americas,1,85,85,85
+2010,one-sided,Asia,11,1527,1643,1886
+2010,one-sided,Europe,1,58,58,60
+2010,one-sided,Middle East,1,602,738,773
+2010,one-sided,Multiple regions,0,0,0,0
+2011,state-based,Africa,15,7906,8463,13112
+2011,state-based,Americas,2,405,405,721
+2011,state-based,Asia,13,11559,11765,14626
+2011,state-based,Europe,1,358,359,518
+2011,state-based,Middle East,6,4248,4644,5242
+2011,state-based,Multiple regions,0,0,0,0
+2011,non-state,Africa,25,3644,3701,4346
+2011,non-state,Americas,9,4485,4575,5006
+2011,non-state,Asia,7,410,410,437
+2011,non-state,Europe,0,0,0,0
+2011,non-state,Middle East,5,321,677,1067
+2011,non-state,Multiple regions,0,0,0,0
+2011,one-sided,Africa,13,1795,1907,2498
+2011,one-sided,Americas,1,371,403,656
+2011,one-sided,Asia,7,814,814,962
+2011,one-sided,Europe,1,39,40,45
+2011,one-sided,Middle East,4,3534,3762,4168
+2011,one-sided,Multiple regions,0,0,0,0
+2012,state-based,Africa,13,6199,6520,9591
+2012,state-based,Americas,2,434,436,623
+2012,state-based,Asia,10,11847,12065,14758
+2012,state-based,Europe,2,539,541,750
+2012,state-based,Middle East,6,52740,54593,59801
+2012,state-based,Multiple regions,0,0,0,0
+2012,non-state,Africa,28,2448,2460,3079
+2012,non-state,Americas,11,6246,6325,6535
+2012,non-state,Asia,8,500,513,550
+2012,non-state,Europe,0,0,0,0
+2012,non-state,Middle East,8,539,769,855
+2012,non-state,Multiple regions,0,0,0,0
+2012,one-sided,Africa,16,1611,1823,2147
+2012,one-sided,Americas,1,34,35,43
+2012,one-sided,Asia,8,722,747,846
+2012,one-sided,Europe,0,0,0,0
+2012,one-sided,Middle East,3,3348,3865,4530
+2012,one-sided,Multiple regions,0,0,0,0
+2013,state-based,Africa,15,6725,7201,14436
+2013,state-based,Americas,2,175,178,328
+2013,state-based,Asia,15,10829,11293,13616
+2013,state-based,Europe,1,286,321,535
+2013,state-based,Middle East,6,70932,74502,79433
+2013,state-based,Multiple regions,0,0,0,0
+2013,non-state,Africa,30,2838,3050,5247
+2013,non-state,Americas,7,4345,4450,4482
+2013,non-state,Asia,4,353,360,415
+2013,non-state,Europe,0,0,0,0
+2013,non-state,Middle East,18,1502,1743,2114
+2013,non-state,Multiple regions,0,0,0,0
+2013,one-sided,Africa,18,4389,4989,5933
+2013,one-sided,Americas,0,0,0,0
+2013,one-sided,Asia,6,1050,1079,1117
+2013,one-sided,Europe,1,40,40,43
+2013,one-sided,Middle East,8,5087,5571,5769
+2013,one-sided,Multiple regions,0,0,0,0
+2014,state-based,Africa,16,8964,10341,16270
+2014,state-based,Americas,2,248,257,372
+2014,state-based,Asia,14,15699,16604,20414
+2014,state-based,Europe,6,4994,5118,5995
+2014,state-based,Middle East,8,81097,83685,88377
+2014,state-based,Multiple regions,0,0,0,0
+2014,non-state,Africa,32,4865,4985,6080
+2014,non-state,Americas,10,3302,3302,3938
+2014,non-state,Asia,1,128,128,128
+2014,non-state,Europe,1,45,45,45
+2014,non-state,Middle East,37,10624,11079,11912
+2014,non-state,Multiple regions,0,0,0,0
+2014,one-sided,Africa,16,8576,9031,11147
+2014,one-sided,Americas,2,77,77,87
+2014,one-sided,Asia,9,647,821,971
+2014,one-sided,Europe,0,0,0,0
+2014,one-sided,Middle East,4,4768,5410,6070
+2014,one-sided,Multiple regions,0,0,0,0
+2015,state-based,Africa,23,9889,10283,14698
+2015,state-based,Americas,2,215,221,278
+2015,state-based,Asia,15,19983,21144,27370
+2015,state-based,Europe,4,1882,2051,2162
+2015,state-based,Middle East,10,68206,70780,75592
+2015,state-based,Multiple regions,0,0,0,0
+2015,non-state,Africa,33,3402,3617,3800
+2015,non-state,Americas,15,3844,4642,4702
+2015,non-state,Asia,5,545,558,799
+2015,non-state,Europe,0,0,0,0
+2015,non-state,Middle East,24,6820,6992,7448
+2015,non-state,Multiple regions,0,0,0,0
+2015,one-sided,Africa,17,3417,3494,4383
+2015,one-sided,Americas,1,32,32,39
+2015,one-sided,Asia,7,418,426,541
+2015,one-sided,Europe,0,0,0,0
+2015,one-sided,Middle East,5,369,596,665
+2015,one-sided,Multiple regions,1,6161,6335,6948
+2016,state-based,Africa,22,8840,9916,15693
+2016,state-based,Americas,2,147,147,176
+2016,state-based,Asia,16,18525,20060,27097
+2016,state-based,Europe,3,693,907,1114
+2016,state-based,Middle East,11,57921,59734,62003
+2016,state-based,Multiple regions,0,0,0,0
+2016,non-state,Africa,38,2511,3053,4055
+2016,non-state,Americas,13,4452,4452,5347
+2016,non-state,Asia,2,651,665,871
+2016,non-state,Europe,0,0,0,0
+2016,non-state,Middle East,21,8639,8948,9767
+2016,non-state,Multiple regions,0,0,0,0
+2016,one-sided,Africa,21,2566,2630,2825
+2016,one-sided,Americas,1,60,60,97
+2016,one-sided,Asia,5,539,557,721
+2016,one-sided,Europe,0,0,0,0
+2016,one-sided,Middle East,3,230,297,319
+2016,one-sided,Multiple regions,1,4311,4393,4728
+2017,state-based,Africa,21,9002,9425,12435
+2017,state-based,Americas,2,144,155,241
+2017,state-based,Asia,17,21688,22548,24423
+2017,state-based,Europe,3,511,536,610
+2017,state-based,Middle East,11,38023,39473,44290
+2017,state-based,Multiple regions,0,0,0,0
+2017,non-state,Africa,53,4501,4728,6091
+2017,non-state,Americas,17,12757,12758,12887
+2017,non-state,Asia,2,385,415,506
+2017,non-state,Europe,0,0,0,0
+2017,non-state,Middle East,21,11930,13150,15660
+2017,non-state,Multiple regions,0,0,0,0
+2017,one-sided,Africa,23,3683,3828,4754
+2017,one-sided,Americas,4,196,208,325
+2017,one-sided,Asia,7,2132,2258,2455
+2017,one-sided,Europe,0,0,0,0
+2017,one-sided,Middle East,3,258,258,265
+2017,one-sided,Multiple regions,1,2773,2797,2965
+2018,state-based,Africa,20,6147,6839,9220
+2018,state-based,Americas,1,190,191,191
+2018,state-based,Asia,17,25814,27363,31871
+2018,state-based,Europe,2,198,273,287
+2018,state-based,Middle East,12,19772,20500,23386
+2018,state-based,Multiple regions,0,0,0,0
+2018,non-state,Africa,49,4758,5392,6160
+2018,non-state,Americas,16,13533,13837,15335
+2018,non-state,Asia,2,354,631,783
+2018,non-state,Europe,0,0,0,0
+2018,non-state,Middle East,17,6883,8012,8888
+2018,non-state,Multiple regions,0,0,0,0
+2018,one-sided,Africa,27,2364,2465,2906
+2018,one-sided,Americas,7,317,347,426
+2018,one-sided,Asia,5,274,281,345
+2018,one-sided,Europe,0,0,0,0
+2018,one-sided,Middle East,1,54,54,57
+2018,one-sided,Multiple regions,1,1947,2040,2179
+2019,state-based,Africa,26,7562,8393,10409
+2019,state-based,Americas,2,174,177,200
+2019,state-based,Asia,17,29702,31769,37268
+2019,state-based,Europe,2,285,337,338
+2019,state-based,Middle East,10,10919,12000,13507
+2019,state-based,Multiple regions,0,0,0,0
+2019,non-state,Africa,43,2674,2920,3768
+2019,non-state,Americas,19,12071,12102,12191
+2019,non-state,Asia,3,140,143,152
+2019,non-state,Europe,0,0,0,0
+2019,non-state,Middle East,8,3362,3740,4287
+2019,non-state,Multiple regions,1,113,127,132
+2019,one-sided,Africa,22,2278,3014,3434
+2019,one-sided,Americas,2,104,104,123
+2019,one-sided,Asia,5,320,333,399
+2019,one-sided,Europe,0,0,0,0
+2019,one-sided,Middle East,3,242,422,616
+2019,one-sided,Multiple regions,1,1535,1663,1826
+2020,state-based,Africa,30,29176,30310,33971
+2020,state-based,Americas,1,28,28,28
+2020,state-based,Asia,14,20453,22027,23369
+2020,state-based,Europe,3,7576,7764,8231
+2020,state-based,Middle East,9,9677,13010,23588
+2020,state-based,Multiple regions,0,0,0,0
+2020,non-state,Africa,50,3560,3615,4119
+2020,non-state,Americas,20,6424,15905,16519
+2020,non-state,Asia,1,50,50,51
+2020,non-state,Europe,0,0,0,0
+2020,non-state,Middle East,7,984,1106,1260
+2020,non-state,Multiple regions,0,0,0,0
+2020,one-sided,Africa,32,5018,5768,7953
+2020,one-sided,Americas,5,285,286,322
+2020,one-sided,Asia,3,257,271,345
+2020,one-sided,Europe,0,0,0,0
+2020,one-sided,Middle East,4,76,140,179
+2020,one-sided,Multiple regions,1,2136,2483,2656
+2021,state-based,Africa,25,133375,135079,141509
+2021,state-based,Americas,1,115,115,125
+2021,state-based,Asia,17,35720,37881,46543
+2021,state-based,Europe,2,207,248,256
+2021,state-based,Middle East,9,25113,26493,37290
+2021,state-based,Multiple regions,0,0,0,0
+2021,non-state,Africa,43,3154,3627,4346
+2021,non-state,Americas,32,8319,17879,19278
+2021,non-state,Asia,1,26,38,38
+2021,non-state,Europe,0,0,0,0
+2021,non-state,Middle East,3,346,364,434
+2021,non-state,Multiple regions,0,0,0,0
+2021,one-sided,Africa,28,4810,5347,6756
+2021,one-sided,Americas,7,293,295,335
+2021,one-sided,Asia,6,938,990,1325
+2021,one-sided,Europe,0,0,0,0
+2021,one-sided,Middle East,3,53,94,117
+2021,one-sided,Multiple regions,2,4721,5304,5912
+2022,state-based,Africa,27,173986,175302,185803
+2022,state-based,Americas,1,122,122,123
+2022,state-based,Asia,17,3808,4417,13802
+2022,state-based,Europe,3,72897,99838,172749
+2022,state-based,Middle East,8,4485,5302,6229
+2022,state-based,Multiple regions,0,0,0,0
+2022,non-state,Africa,43,4314,4469,5193
+2022,non-state,Americas,37,5074,14294,15436
+2022,non-state,Asia,2,73,104,105
+2022,non-state,Europe,0,0,0,0
+2022,non-state,Middle East,4,838,875,1098
+2022,non-state,Multiple regions,0,0,0,0
+2022,one-sided,Africa,30,5015,5365,7101
+2022,one-sided,Americas,14,687,690,712
+2022,one-sided,Asia,4,874,939,1040
+2022,one-sided,Europe,1,676,1132,1691
+2022,one-sided,Middle East,2,220,237,350
+2022,one-sided,Multiple regions,1,3289,3809,4717
+2023,state-based,Africa,28,26516,27687,42775
+2023,state-based,Americas,1,88,89,90
+2023,state-based,Asia,17,3988,4309,11702
+2023,state-based,Europe,3,71587,76813,135743
+2023,state-based,Middle East,10,29832,30019,34199
+2023,state-based,Multiple regions,0,0,0,0
+2023,non-state,Africa,32,4228,4416,5465
+2023,non-state,Americas,41,6439,13903,15002
+2023,non-state,Asia,3,163,197,234
+2023,non-state,Europe,1,49,49,49
+2023,non-state,Middle East,4,557,577,627
+2023,non-state,Multiple regions,0,0,0,0
+2023,one-sided,Africa,25,6325,6548,9034
+2023,one-sided,Americas,14,818,835,931
+2023,one-sided,Asia,4,679,707,768
+2023,one-sided,Europe,1,13,314,417
+2023,one-sided,Middle East,2,717,719,729
+2023,one-sided,Multiple regions,1,1973,2218,2417
+2024,state-based,Africa,26,16230,17387,29054
+2024,state-based,Americas,2,405,443,460
+2024,state-based,Asia,17,4697,4857,7688
+2024,state-based,Europe,3,81021,102201,127087
+2024,state-based,Middle East,10,29143,30020,31344
+2024,state-based,Multiple regions,1,84,130,198
+2024,non-state,Africa,39,2597,3103,3189
+2024,non-state,Americas,32,4986,13121,13460
+2024,non-state,Asia,5,483,724,792
+2024,non-state,Europe,0,0,0,0
+2024,non-state,Middle East,3,767,777,800
+2024,non-state,Multiple regions,0,0,0,0
+2024,one-sided,Africa,27,5750,8043,9560
+2024,one-sided,Americas,16,1261,1406,1501
+2024,one-sided,Asia,7,616,773,954
+2024,one-sided,Europe,0,0,0,0
+2024,one-sided,Middle East,2,67,79,101
+2024,one-sided,Multiple regions,2,3776,3959,4631
+2025,state-based,Africa,29,29459,32497,65563
+2025,state-based,Americas,2,1392,1509,1666
+2025,state-based,Asia,19,6206,6570,9692
+2025,state-based,Europe,1,87321,94741,140889
+2025,state-based,Middle East,13,16673,17545,18342
+2025,state-based,Multiple regions,1,337,781,1044
+2025,non-state,Africa,34,4043,4337,7531
+2025,non-state,Americas,32,3662,9124,9587
+2025,non-state,Asia,1,31,31,31
+2025,non-state,Europe,0,0,0,0
+2025,non-state,Middle East,8,910,991,1003
+2025,non-state,Multiple regions,0,0,0,0
+2025,one-sided,Africa,29,13932,69619,87902
+2025,one-sided,Americas,13,1515,1713,1776
+2025,one-sided,Asia,5,359,485,510
+2025,one-sided,Europe,0,0,0,0
+2025,one-sided,Middle East,5,1762,2104,2383
+2025,one-sided,Multiple regions,3,2409,2532,2668

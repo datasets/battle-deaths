@@ -1,0 +1,60 @@
+[
+  {
+    "url": "https://ucdp.uu.se/downloads/",
+    "file": "ucdp-downloads-page.html",
+    "retrieved": "2026-11-29",
+    "bytes": 138425,
+    "sha256": "db03b5cc3756df5b50dc297069eaa4a1eec08ecd0826924f17cfffcd0cfbe1e5"
+  },
+  {
+    "url": "https://ucdp.uu.se/downloads/brd/ucdp-brd-conf-261-csv.zip",
+    "file": "BattleDeaths_v26_1_conf.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 314095,
+    "sha256": "b34ecb57f1fc0e73d4bfd7b080212da429af3135a8d360b1c902e45506f81147",
+    "zip_bytes": 39816,
+    "zip_sha256": "a88c81fb727f10a689ff0084bacf78e6fbfaadbbe925a608f6e7be2f44a6141e",
+    "rows": 1650
+  },
+  {
+    "url": "https://ucdp.uu.se/downloads/nsos/ucdp-nonstate-261-csv.zip",
+    "file": "NonState_v26_1.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 439464,
+    "sha256": "14077bbef099f19da95f60b7c57f2aaa5cff3a16731b5d71012c6b1ac10954b3",
+    "zip_bytes": 75556,
+    "zip_sha256": "ab0bd86cf55123272705a6ad7874618ab71fae87b5d9662f6a40acee198a3cd2",
+    "rows": 1821
+  },
+  {
+    "url": "https://ucdp.uu.se/downloads/nsos/ucdp-onesided-261-csv.zip",
+    "file": "OneSided_v26_1.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 188066,
+    "sha256": "603a9f8eb084b025b3097cc797012e0a533abe8b2089c7169e16688cd40a1d5c",
+    "zip_bytes": 28884,
+    "zip_sha256": "ecd346fdb72d23bf75aee0845a610e5f81f35caf76991ec875089070b1f39a8f",
+    "rows": 1408
+  },
+  {
+    "url": "https://ucdp.uu.se/downloads/brd/ucdp-brd-codebook-261.pdf",
+    "file": "codebooks/ucdp-brd-codebook-261.pdf",
+    "retrieved": "2026-11-29",
+    "bytes": 2150157,
+    "sha256": "b0f9162cee38358dc108c7ecf4218c7b6c121e64d456b04a9fcbf1f8414b9b75"
+  },
+  {
+    "url": "https://ucdp.uu.se/downloads/nsos/ucdp-nonstate-261.pdf",
+    "file": "codebooks/ucdp-nonstate-261.pdf",
+    "retrieved": "2026-11-29",
+    "bytes": 2302318,
+    "sha256": "e02f119b93781cf1801a3383a35f6249c542e1a37b14ebca662c1aeeeac0e36c"
+  },
+  {
+    "url": "https://ucdp.uu.se/downloads/nsos/ucdp-onesided-261.pdf",
+    "file": "codebooks/ucdp-onesided-261.pdf",
+    "retrieved": "2026-11-29",
+    "bytes": 1571704,
+    "sha256": "990f3b477e69d173362db8202a9d52d8f2eb743887602a0d45e94d60489f56cc"
+  }
+]
