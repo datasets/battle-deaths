@@ -2,7 +2,7 @@ How many people were killed in the world's armed conflicts, conflict by conflict
 
 ## What stands out
 
-From UCDP version 26.1, using best estimates. In 2025 UCDP counted 153,643 battle-related deaths in state-based armed conflicts, 2.9 times the 52,676 it counted in 2019. The war between Russia and Ukraine accounted for 94,741 of them (62%; UCDP's low and high estimates are 87,321 and 140,889). Next came Israel's war with Hamas and other Palestinian armed groups (14,434) and the war between Sudan's government and the RSF and allied groups (12,269). The highest year in the 1989-2025 series is 2022, with 284,981; 2025 was close to 2024 (155,038).
+All death totals, comparisons and rankings below use UCDP version 26.1 best estimates; ranges give UCDP's low and high estimates. In 2025, state-based armed conflicts accounted for 153,643 battle-related deaths (141,388–237,196), 2.9 times the 52,676 in 2019 (48,642–61,722). Using UCDP's primary-side names, the largest conflict was Government of Russia (Soviet Union) versus Government of Ukraine: 94,741 deaths, or 62% of the state-based total (87,321–140,889). Next were Government of Israel versus Hamas, PIJ, PRC, Palestinian Mujahideen Movement: 14,434 (13,818–15,110); and Government of Sudan versus RSF, SFA, SPLM/A-North: 12,269 (11,718–12,661). Across 1989–2025, the highest annual state-based best estimate was 284,981 in 2022 (255,298–378,706). The 2025 best estimate was close to 2024's 155,038 (131,580–195,831).
 
 ## Data
 
@@ -11,7 +11,7 @@ From UCDP version 26.1, using best estimates. In 2025 UCDP counted 153,643 battl
 - `data/one-sided-violence.csv`: one row per actor and year that killed at least 25 civilians (1,408 rows). Columns: `year`, `conflict_id`, `actor_id`, `actor_name`, `actor_name_full`, `is_government`, `location`, `region` and the three estimates.
 - `data/deaths-by-region.csv`: totals by `year`, `violence_type` (state-based, non-state, one-sided) and `region` (Africa, Americas, Asia, Europe, Middle East, Multiple regions), with `count` (conflicts or actors) and the summed `deaths_low`, `deaths_best`, `deaths_high` (666 rows: every combination, zeros included).
 
-Regions are UCDP's: Europe, Middle East, Asia, Africa and the Americas, defined by Gleditsch and Ward country codes. For state-based conflicts the region is that of the incompatibility, not of the fighting, so the Russia-Ukraine war counts under Europe. A few rows have more than one region (in state-based conflicts: the 2001 and 2003 US-led wars in Afghanistan and Iraq, and the United States and United Kingdom against the side UCDP names Government of Yemen (North Yemen) in 2024-2025). In the row files they list each region, separated by "; ". In `deaths-by-region.csv` each such row is counted once, under Multiple regions, so regions add up to the world total without double counting.
+Regions are UCDP's: Europe, Middle East, Asia, Africa and the Americas, defined by Gleditsch and Ward country codes. For state-based conflicts the region is that of the incompatibility, not of the fighting, so Government of Russia (Soviet Union) versus Government of Ukraine counts under Europe. A few rows have more than one region (state-based conflict-years: conflict 13692 in 2001, conflict 420 in 2003, and conflict 16099 in 2024 and 2025). In the row files they list each region, separated by "; ". In `deaths-by-region.csv` each such row is counted once, under Multiple regions, so regions add up to the world total without double counting.
 
 ## Definitions (UCDP)
 
@@ -23,12 +23,12 @@ Regions are UCDP's: Europe, Middle East, Asia, Africa and the Americas, defined 
 
 ## Caveats
 
-- **These are estimates from public reports.** UCDP's figures are deliberately cautious and based on publicly available sources; many events go unreported. The range can be wide: for Russia-Ukraine in 2025 the high estimate is 49% above the best estimate; for the Sudan Founding Alliance's killing of civilians in 2025 the best estimate is 61,973 but the low estimate is 8,288. Use `deaths_best` for totals and rankings and show the range where it matters.
+- **These are estimates from public reports.** UCDP's figures are deliberately cautious and based on publicly available sources; many events go unreported. The range can be wide: for Government of Russia (Soviet Union) versus Government of Ukraine in 2025 the high estimate is 49% above the best estimate; for the Sudan Founding Alliance's killing of civilians in 2025 the best estimate is 61,973 but the low estimate is 8,288. Use `deaths_best` for totals and rankings and show the range where it matters.
 - **Low estimates can fall below the threshold**, even to 0 (75 state-based conflict-years have a low estimate under 25), because inclusion is decided on the best estimate.
-- **Only conflicts above the threshold are listed.** A conflict-year with fewer than 25 deaths does not appear, so totals miss violence below the threshold.
+- **Only conflict-years or actor-years meeting the threshold are listed.** Inclusion requires a UCDP best estimate of at least 25 deaths in the relevant category; observations below that threshold do not appear.
 - **Do not add the three types without thinking.** UCDP codes each death to one category, but the one-sided figures are civilians killed deliberately, not battle deaths.
-- **The 1994 Rwandan genocide dominates the one-sided series** (779,685 best estimate that year, almost all by the Government of Rwanda), so plot that series with care.
-- **Location columns are not geography.** UCDP warns that `battle_location` and `location` list a country if even one death occurred there; use UCDP's Georeferenced Event Dataset (GED) for spatial analysis.
+- **The worldwide one-sided-violence series peaks in 1994** at 779,685 deaths (UCDP best estimate), of which 759,800 (97.4%) are attributed to Government of Rwanda. This exceptional year strongly affects the scale of charts.
+- **Location fields have different meanings.** In the state-based table, `location` identifies the country or countries whose governments have a primary claim to the incompatibility; `battle_location` lists countries where deaths were recorded. In the non-state and one-sided tables, `location` lists countries where violence occurred. These occurrence fields include a country even if only one death occurred there and do not allocate deaths geographically; use UCDP's Georeferenced Event Dataset (GED) for spatial analysis.
 - **UCDP revises past years** with every annual release. This is version 26.1; numbers from other versions will differ. Names are UCDP's (e.g. "Russia (Soviet Union)", "DR Congo (Zaire)").
 
 ## Source and licence

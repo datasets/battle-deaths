@@ -3,11 +3,12 @@
 Claims (README intro, "What stands out", Data and Caveats; PACK.md). All from UCDP version 26.1, best estimates unless stated:
 
 - 2025 state-based battle-related deaths: 153,643 (low 141,388, high 237,196) in 65 conflicts; 2019: 52,676 (ratio 2.92, "2.9 times"); 2024: 155,038.
-- 2025 largest conflicts: Russia-Ukraine (conflict 13243) 94,741, 61.7% of the total ("62%"), low 87,321, high 140,889 (high 48.7% above best, "49%"); Israel vs Hamas, PIJ, PRC, Palestinian Mujahideen Movement (conflict 234) 14,434; Sudan government vs RSF, SFA, SPLM/A-North (conflict 309) 12,269.
-- Highest year in 1989-2025: 2022, 284,981 (next: 2021, 199,816). Lowest: 2005, 12,437.
-- 2025 non-state: 14,483; one-sided: 76,453 (2024: 14,260), of which Sudan Founding Alliance (SFA) best 61,973, low 8,288, high 77,011; the only year with more one-sided deaths is 1994 (779,685), 97.4% of it by the Government of Rwanda (759,800).
+- 2025 largest conflicts: Government of Russia (Soviet Union) versus Government of Ukraine (conflict 13243) 94,741, 61.7% of the total ("62%"), low 87,321, high 140,889 (high 48.7% above best, "49%"); Government of Israel versus Hamas, PIJ, PRC, Palestinian Mujahideen Movement (conflict 234) 14,434; Government of Sudan versus RSF, SFA, SPLM/A-North (conflict 309) 12,269.
+- State-based battle-related deaths, UCDP best estimates, 1989–2025: highest annual total 2022, 284,981 (low 255,298, high 378,706); second-highest 2021, 199,816; lowest 2005, 12,437. Also low/high: 2019 48,642–61,722; 2024 131,580–195,831.
+- 2025 non-state: 14,483; one-sided: 76,453 (2024: 14,260), of which Sudan Founding Alliance (SFA) best 61,973, low 8,288, high 77,011; within 1989–2025, the only year with a higher worldwide one-sided-violence best estimate than 2025 is 1994 (779,685), 97.4% of it by the Government of Rwanda (759,800).
 - 2025 state-based by region: Europe 94,741, Africa 32,497, Middle East 17,545, Asia 6,570, Americas 1,509, Multiple regions 781.
-- 75 state-based conflict-years have a low estimate under 25. Multi-region state-based rows: 2001 (Afghanistan vs UK, US), 2003 (Australia, UK, US vs Iraq), 2024 and 2025 (UK, US vs Government of Yemen (North Yemen)).
+- 75 state-based conflict-years have a low estimate under 25. Multi-region state-based conflict-years: conflict 13692 in 2001; conflict 420 in 2003; conflict 16099 in 2024 and 2025.
+- 2025 state-based plus non-state battle deaths: 168,126, of which Government of Russia (Soviet Union) versus Government of Ukraine is 56.35% (state-based only: 61.7%).
 - Row counts: 1,650 / 1,821 / 1,408 / 666.
 
 Also check the licence quote in `archive/PROVENANCE.md` and the README against https://ucdp.uu.se/downloads/ (archived as `archive/ucdp-downloads-page.html`), and the definitions against the codebooks in `archive/codebooks/`.
@@ -31,6 +32,8 @@ console.log(JSON.stringify({
   state_based_best: { [last]: s25, 2024: tot(S, 2024), 2019: s19, ratio_last_vs_2019: +(s25 / s19).toFixed(2), low_last: tot(S, last, "deaths_low"), high_last: tot(S, last, "deaths_high") },
   conflicts_last: S.filter((r) => +r.year === last).length, conflicts_2019: S.filter((r) => +r.year === 2019).length,
   top5_last: top,
+  low_high: Object.fromEntries([2019, 2024, 2022].map((y) => [y, [tot(S, y, "deaths_low"), tot(S, y, "deaths_high")]])),
+  state_plus_nonstate_last: tot(S, last) + tot(N, last), russia_share_of_state_plus_nonstate_pct: +(100 * top[0].best / (tot(S, last) + tot(N, last))).toFixed(2),
   peak_year: series.reduce((a, b) => (b[1] > a[1] ? b : a)), second: [...series].sort((a, b) => b[1] - a[1])[1], lowest: series.reduce((a, b) => (b[1] < a[1] ? b : a)),
   region_state_based_last: regionLast,
   non_state_best_last: tot(N, last), one_sided_best_last: tot(O, last), one_sided_2024: tot(O, 2024),
@@ -110,6 +113,22 @@ Output (2026-11-29):
    "share_pct": 2.5
   }
  ],
+ "low_high": {
+  "2019": [
+   48642,
+   61722
+  ],
+  "2022": [
+   255298,
+   378706
+  ],
+  "2024": [
+   131580,
+   195831
+  ]
+ },
+ "state_plus_nonstate_last": 168126,
+ "russia_share_of_state_plus_nonstate_pct": 56.35,
  "peak_year": [
   2022,
   284981

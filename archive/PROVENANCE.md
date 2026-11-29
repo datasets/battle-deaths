@@ -39,3 +39,5 @@ UCDP's downloads page (archived as `ucdp-downloads-page.html`, sha256 `db03b5cc3
 ## Citation
 
 For each of the three datasets the downloads page says "Please cite" Davies, Pettersson and Öberg, "Organized violence 1989–2025, and violent political protests", Journal of Peace Research, 2026, https://doi.org/10.1093/jopres/xjag046 (the codebooks give it as volume 63(4)). It also lists, for the Non-State Conflict Dataset, Sundberg, Eck and Kreutz (2012), Journal of Peace Research 49(2), and for the One-sided Violence Dataset, Eck and Hultman (2007), Journal of Peace Research 44(2). The codebooks add: "Always include the Version number in analyses using the dataset."
+
+The BRD codebook is internally inconsistent: its dyadic-variable table gives incompatibility codes 1 = territory and 2 = government, while its conflict-variable table reverses those labels. We retain 1 = territory and 2 = government, consistent with the dyadic table and the archived CSV: every code-1 row names a territory and every code-2 row leaves that field empty.
