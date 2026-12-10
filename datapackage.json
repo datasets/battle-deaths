@@ -1,7 +1,7 @@
 {
   "name": "battle-deaths",
-  "title": "Battle-Related Deaths in Armed Conflicts, Non-State Conflicts and One-Sided Violence, 1989-2025 (UCDP)",
-  "description": "Deaths in organized violence worldwide, 1989-2025, from the Uppsala Conflict Data Program (UCDP), version 26.1: battle-related deaths in each state-based armed conflict per year (conflicts where at least one side is the government of a state and at least 25 battle-related deaths occur in a calendar year), with conflict sides, location, region, type of conflict and incompatibility; deaths in non-state conflicts (between organized groups, neither of them a government); deaths of civilians in one-sided violence by governments and formally organized groups; and totals by year, region and type of violence. Every figure keeps UCDP's low, best and high estimates. Frozen snapshot of UCDP version 26.1, retrieved 2026-11-29. Source: UCDP, Uppsala University (CC BY 4.0).",
+  "title": "Deaths in Armed Conflicts and Organized Violence, 1989–2025",
+  "description": "Deaths in state-based armed conflicts, non-state conflicts and one-sided violence, with annual and regional totals. Preserves UCDP version 26.1 low, best and high estimates. Frozen snapshot.",
   "status": "structured",
   "licenses": [
     {

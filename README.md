@@ -1,3 +1,7 @@
+Deaths in state-based armed conflicts, non-state conflicts and one-sided violence, with annual and regional totals. Preserves UCDP version 26.1 low, best and high estimates. Frozen snapshot.
+
+## Coverage and sources
+
 How many people were killed in the world's armed conflicts, conflict by conflict and year by year since 1989, as counted by the Uppsala Conflict Data Program (UCDP) at Uppsala University. The main table gives battle-related deaths in every state-based armed conflict (one where at least one side is the government of a state and the fighting kills at least 25 people in a calendar year), with the sides, location, region, type of conflict and what it is fought over. Two smaller tables add UCDP's other kinds of organized violence: fighting between groups none of which is a government (non-state conflict), and deliberate killing of civilians by governments and armed groups (one-sided violence). A fourth table sums all three by year and region. Every figure keeps UCDP's low, best and high estimates. In 2025 UCDP counted 153,643 battle-related deaths (best estimate; low 141,388, high 237,196) in 65 state-based conflicts, 14,483 deaths in non-state conflicts and 76,453 civilians killed in one-sided violence.
 
 ## What stands out
