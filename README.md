@@ -1,4 +1,4 @@
-Deaths in state-based armed conflicts, non-state conflicts and one-sided violence, with annual and regional totals. Preserves UCDP version 26.1 low, best and high estimates. Frozen snapshot.
+About 150,000 people were killed in armed conflicts involving governments in 2025, six in ten of them in Europe; in the mid-2000s the yearly toll was nearer 20,000. Deaths in every armed conflict, fight between armed groups and campaign of killing civilians worldwide since 1989, from the Uppsala Conflict Data Program.
 
 ## Coverage and sources
 

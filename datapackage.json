@@ -1,7 +1,7 @@
 {
   "name": "battle-deaths",
-  "title": "Deaths in Armed Conflicts and Organized Violence, 1989–2025",
-  "description": "Deaths in state-based armed conflicts, non-state conflicts and one-sided violence, with annual and regional totals. Preserves UCDP version 26.1 low, best and high estimates. Frozen snapshot.",
+  "title": "Deaths in Armed Conflicts",
+  "description": "About 150,000 people were killed in armed conflicts involving governments in 2025, six in ten of them in Europe; in the mid-2000s the yearly toll was nearer 20,000. Deaths in every armed conflict, fight between armed groups and campaign of killing civilians worldwide since 1989, from the Uppsala Conflict Data Program.",
   "status": "structured",
   "licenses": [
     {
@@ -352,7 +352,7 @@
   "views": [
     {
       "name": "state-based-deaths-by-region-chart",
-      "title": "Battle-related deaths in state-based armed conflicts by region, 1989-2025 (UCDP best estimates)",
+      "title": "Battle deaths peaked at 285,000 in 2022, the most since at least 1989",
       "resources": [
         "deaths-by-region"
       ],
@@ -375,16 +375,8 @@
             "axis": {
               "title": null,
               "labelAngle": 0,
-              "values": [
-                1989,
-                1995,
-                2000,
-                2005,
-                2010,
-                2015,
-                2020,
-                2025
-              ]
+              "labelExpr": "toNumber(datum.value) % 5 == 0 ? datum.label : ''",
+              "ticks": false
             }
           },
           "y": {
@@ -393,7 +385,8 @@
             "aggregate": "sum",
             "stack": "zero",
             "axis": {
-              "title": "Battle-related deaths (best estimate)"
+              "title": "Battle deaths",
+              "format": ","
             }
           },
           "color": {
@@ -412,22 +405,25 @@
           "tooltip": [
             {
               "field": "year",
-              "type": "ordinal"
+              "type": "ordinal",
+              "title": "Year"
             },
             {
               "field": "region",
-              "type": "nominal"
+              "type": "nominal",
+              "title": "Region"
             },
             {
               "field": "deaths_best",
               "type": "quantitative",
               "aggregate": "sum",
-              "title": "deaths (best)",
+              "title": "Deaths (best estimate)",
               "format": ","
             }
           ]
         }
-      }
+      },
+      "description": "Deaths in armed conflicts where at least one side is a government, by region, each year (best estimates)."
     }
   ]
 }
