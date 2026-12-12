@@ -385,8 +385,7 @@
             "aggregate": "sum",
             "stack": "zero",
             "axis": {
-              "title": "Battle deaths",
-              "format": ","
+              "title": "Battle deaths"
             }
           },
           "color": {
